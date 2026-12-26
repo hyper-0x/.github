@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Run your AI agents safely.</b><br>
-  One desktop app for Claude Code, Codex, OpenCode, Gemini CLI and your own tools.
+  Hyper-0x ADE is one desktop app for Claude Code, Codex, OpenCode, Gemini CLI and your own tools.
 </p>
 
 <p align="center">
@@ -17,9 +17,9 @@
 
 | Downloads | What it is |
 |---|---|
-| [Hyper-0x app](https://github.com/hyper-0x/h0x-ADE-Releases) | The desktop app for Windows, macOS and Linux |
-| [Hyper-0x core](https://github.com/hyper-0x/h0x-ADE-Core-Releases) | The background engine the app installs for you |
-| [Hyper-0x runtime](https://github.com/hyper-0x/h0x-ADE-Runtime-Releases) | Hyper-0x inside your terminal |
+| [Hyper-0x ADE](https://github.com/hyper-0x/h0x-ADE-Releases) | The desktop app for Windows, macOS and Linux |
+| [Hyper-0x ADE core](https://github.com/hyper-0x/h0x-ADE-Core-Releases) | The background engine the app installs for you |
+| [Hyper-0x ADE runtime](https://github.com/hyper-0x/h0x-ADE-Runtime-Releases) | Hyper-0x inside your terminal |
 
 ## Links and social profiles
 
